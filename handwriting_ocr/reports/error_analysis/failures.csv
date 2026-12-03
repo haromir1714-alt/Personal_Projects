@@ -1,0 +1,100 @@
+sample,image,reference,prediction,edit_distance
+260,data\synthetic\test\images\000259.png,7784 Science Handwriting System English,7784 Science Handwriting 545 Lem English,5
+120,data\synthetic\test\images\000119.png,Science Output Train 8856,Sciomce Output Train 8456,3
+466,data\synthetic\test\images\000465.png,Vision Program OCR Recognition,4i5 on Program OCR Recognition,3
+470,data\synthetic\test\images\000469.png,System World English,54 tem World English,3
+11,data\synthetic\test\images\000010.png,5037 Vision,5037 4i5ion,2
+31,data\synthetic\test\images\000030.png,Network System Vision,Networr System Vihion,2
+45,data\synthetic\test\images\000044.png,Code 2313 Random OCR Neural,Code 2368 Random OCR Neural,2
+93,data\synthetic\test\images\000092.png,Data Python 4431 Neural,62ta Python 4431 Neural,2
+148,data\synthetic\test\images\000147.png,Image 3266 OpenAI Learning,Image 3266 OperAI Leanning,2
+150,data\synthetic\test\images\000149.png,Data 9185 Data Recognition,Date 9185 Data Recognitinn,2
+154,data\synthetic\test\images\000153.png,Number 5793 Program Output,Number 5793 Prodeam Output,2
+208,data\synthetic\test\images\000207.png,200 Recognition Digital,200 Leaognition Digital,2
+292,data\synthetic\test\images\000291.png,Neural Network 9948 Test Recognition,Neural Network 9948 Tes 4 Recognition,2
+295,data\synthetic\test\images\000294.png,Code Handwriting 1423 OCR,Code Handwritl1g 1423 OCR,2
+311,data\synthetic\test\images\000310.png,Computer Digital Computer 1799 Train,Combuter 6igital Computer 1799 Train,2
+316,data\synthetic\test\images\000315.png,8785 Network Image,8765 Network Imagr,2
+394,data\synthetic\test\images\000393.png,Learning Random Network,Learning Random Networ 4,2
+456,data\synthetic\test\images\000455.png,Model 1488 Code Model Neural,Model 1488 Code Model Neulnl,2
+457,data\synthetic\test\images\000456.png,Machine Machine Science English 379,Machine Machine Science Englinn 379,2
+471,data\synthetic\test\images\000470.png,Neural English,Neural E08lish,2
+486,data\synthetic\test\images\000485.png,4995 Model Train Computer Python,4995 Model 4nain Computer Python,2
+491,data\synthetic\test\images\000490.png,OpenAI Science Random Model,OpenAI Sc Lence Random Model,2
+15,data\synthetic\test\images\000014.png,Hello 2827,Hello 2527,1
+21,data\synthetic\test\images\000020.png,Deep Digital 761,Deep Diginal 761,1
+22,data\synthetic\test\images\000021.png,OpenAI Text Handwriting,OpanAI Text Handwriting,1
+29,data\synthetic\test\images\000028.png,OCR Model Image,OCR Model ICmage,1
+54,data\synthetic\test\images\000053.png,Science Computer Data,Science Computer Dat4,1
+63,data\synthetic\test\images\000062.png,200 Input,204 Input,1
+65,data\synthetic\test\images\000064.png,Vision 1032 Data Learning,Vision 1032 DataLearning,1
+66,data\synthetic\test\images\000065.png,Output Neural 9666 Image Test,Output Neural 9666 Image Text,1
+70,data\synthetic\test\images\000069.png,Learning System 391 Train Recognition,Learning System 391 Train Rccognition,1
+98,data\synthetic\test\images\000097.png,Digital Hello Vision System,Dig tal Hello Vision System,1
+109,data\synthetic\test\images\000108.png,3122 Input World Python Image,3122 Input World Pythom Image,1
+116,data\synthetic\test\images\000115.png,Model 2600 Machine System,Model 2600 Macnine System,1
+118,data\synthetic\test\images\000117.png,Deep 7334 Random Computer Test,Deep 2334 Random Computer Test,1
+122,data\synthetic\test\images\000121.png,Image Hello Python OpenAI,Image 4ello Python OpenAI,1
+124,data\synthetic\test\images\000123.png,Image Learning Text Input 9555,Image Learning Text Inpu0 9555,1
+128,data\synthetic\test\images\000127.png,Data 5088 Vision,Dasa 5088 Vision,1
+137,data\synthetic\test\images\000136.png,OCR 6937,OCR 6931,1
+140,data\synthetic\test\images\000139.png,Hello 6233 Train System Number,Hello 6233 Teain System Number,1
+141,data\synthetic\test\images\000140.png,387 Image Science Vision Input,367 Image Science Vision Input,1
+143,data\synthetic\test\images\000142.png,792 Text,791 Text,1
+169,data\synthetic\test\images\000168.png,Recognition Train Hello Recognition 854,Recognition Train Hello Recognition 654,1
+171,data\synthetic\test\images\000170.png,Text Learning Python 5880,Text Learning Python 5680,1
+173,data\synthetic\test\images\000172.png,Output 8467,Out put 8467,1
+176,data\synthetic\test\images\000175.png,7476 Handwriting Image,7476 Hancwriting Image,1
+177,data\synthetic\test\images\000176.png,OpenAI Text,OpenAI Tex5,1
+181,data\synthetic\test\images\000180.png,Vision Handwriting 9598 World World,Vision Handwriting 9598 Worla World,1
+188,data\synthetic\test\images\000187.png,7304 Hello Vision,7344 Hello Vision,1
+195,data\synthetic\test\images\000194.png,Text Test Random Code,Text Test Ranwom Code,1
+203,data\synthetic\test\images\000202.png,Text Deep Program 3915 Code,Text Deep Program 3925 Code,1
+221,data\synthetic\test\images\000220.png,Test Learning 7337 Neural,Test Learning 7337 Ntural,1
+230,data\synthetic\test\images\000229.png,Handwriting Python 3223 Handwriting Data,Handwriting Python 3223 Handwriting Date,1
+233,data\synthetic\test\images\000232.png,World 7509 Random Input Train,World 7509 Randem Input Train,1
+234,data\synthetic\test\images\000233.png,English 6162 Handwriting Test Vision,English 6168 Handwriting Test Vision,1
+236,data\synthetic\test\images\000235.png,Learning World OpenAI 838,Learning World OeenAI 838,1
+237,data\synthetic\test\images\000236.png,Random Input 9944,Random Input 4944,1
+238,data\synthetic\test\images\000237.png,Hello Digital 8710,Hello Digital 6710,1
+240,data\synthetic\test\images\000239.png,8436 Vision Learning Science,8436 Vision Ltarning Science,1
+242,data\synthetic\test\images\000241.png,7312 Network,7212 Network,1
+252,data\synthetic\test\images\000251.png,Neural Network Test Program,Neural Network 4est Program,1
+257,data\synthetic\test\images\000256.png,Digital Text 8619 Learning,Digital Text 2619 Learning,1
+263,data\synthetic\test\images\000262.png,English Learning Train 9884,English Learning Taain 9884,1
+271,data\synthetic\test\images\000270.png,Input Recognition 1230 Network,Input Rccognition 1230 Network,1
+279,data\synthetic\test\images\000278.png,Vision Vision Data,Vision Vision 4ata,1
+282,data\synthetic\test\images\000281.png,3368 Learning,3365 Learning,1
+284,data\synthetic\test\images\000283.png,1849 Test Handwriting,1649 Test Handwriting,1
+286,data\synthetic\test\images\000285.png,4875 Random,4875 Randwm,1
+288,data\synthetic\test\images\000287.png,Network Digital 7599,Network Diggtal 7599,1
+296,data\synthetic\test\images\000295.png,OCR 1916,OCR 1716,1
+302,data\synthetic\test\images\000301.png,Machine Text Program Handwriting,Machine Text Progrom Handwriting,1
+310,data\synthetic\test\images\000309.png,8007 Science Program,6007 Science Program,1
+319,data\synthetic\test\images\000318.png,Code Random Digital,Code Random Disital,1
+336,data\synthetic\test\images\000335.png,Output 321,Output 521,1
+339,data\synthetic\test\images\000338.png,Image Program Recognition,Image Program Rccognition,1
+349,data\synthetic\test\images\000348.png,Train Deep Digital World 7777,Train Deep Digital World 7277,1
+352,data\synthetic\test\images\000351.png,Digital OpenAI 9212 Random,Digital OeenAI 9212 Random,1
+354,data\synthetic\test\images\000353.png,Train Code Network,Srain Code Network,1
+362,data\synthetic\test\images\000361.png,Vision Recognition Digital,Vision Recognition Digithl,1
+369,data\synthetic\test\images\000368.png,4571 Handwriting Program,4571 Handwriting PCogram,1
+373,data\synthetic\test\images\000372.png,System 6396 Python System,System 6296 Python System,1
+388,data\synthetic\test\images\000387.png,Image Code Python OpenAI,Imagl Code Python OpenAI,1
+391,data\synthetic\test\images\000390.png,OpenAI 6129,OpanAI 6129,1
+399,data\synthetic\test\images\000398.png,Output Python Computer 9275,Output Python Computer 9225,1
+402,data\synthetic\test\images\000401.png,Neural Deep 894,Neural Delp 894,1
+406,data\synthetic\test\images\000405.png,Digital 8901 Deep,Digital 6901 Deep,1
+408,data\synthetic\test\images\000407.png,Python Image 3271 Science Image,Python Image 5271 Science Image,1
+421,data\synthetic\test\images\000420.png,9876 Input Code,9276 Input Code,1
+422,data\synthetic\test\images\000421.png,OCR 2957 Number System,OCR 4957 Number System,1
+430,data\synthetic\test\images\000429.png,Number,Numbee,1
+434,data\synthetic\test\images\000433.png,7718 Machine,4718 Machine,1
+450,data\synthetic\test\images\000449.png,Machine System Output System 6391,Machine System Output Syytem 6391,1
+451,data\synthetic\test\images\000450.png,7943 Vision,7443 Vision,1
+453,data\synthetic\test\images\000452.png,Train 30,Train 32,1
+460,data\synthetic\test\images\000459.png,701 Vision Number,401 Vision Number,1
+468,data\synthetic\test\images\000467.png,Data OCR Machine Program 1964,Data OCR Machine Pronram 1964,1
+469,data\synthetic\test\images\000468.png,Learning Image 5448,Learaing Image 5448,1
+478,data\synthetic\test\images\000477.png,Text Code 8895,Text Code 8695,1
+499,data\synthetic\test\images\000498.png,Random 1429 Recognition Random,Random 1429 Rccognition Random,1
