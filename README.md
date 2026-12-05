@@ -41,12 +41,21 @@
 
 ---
 
+### 04. Shopping List
+
+상품 추가·삭제·구매 체크와 브라우저 저장을 지원하는 한국어 장보기 목록입니다.
+
+[프로젝트 바로가기](./shopping_list)
+
+---
+
 ## Repository Structure
 
     Personal_Projects/
     +-- handwriting_ocr/
     +-- personal_task/
     +-- quiz_/
+    +-- shopping_list/
     +-- .gitignore
     +-- README.md
 

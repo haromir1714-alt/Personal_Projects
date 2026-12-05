@@ -1,0 +1,14 @@
+{
+  "name": "shopping-list",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "로컬 브라우저에서 사용하는 한국어 쇼핑 리스트",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/model.test.mjs tests/server.test.mjs",
+    "test:http": "node --test tests/http.test.mjs",
+    "test:browser": "node tests/browser.mjs"
+  }
+}

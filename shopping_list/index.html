@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#266348">
+  <meta name="description" content="살 물건을 적고, 구매한 물건을 체크하는 나만의 쇼핑 리스트">
+  <title>장보기 노트 · 쇼핑 리스트</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#item-name">목록 입력으로 바로가기</a>
+  <div class="page">
+    <header class="page-header">
+      <a class="brand" href="/" aria-label="장보기 노트 홈">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h16l-2 12H6L4 8Zm4 0 4-6 4 6M9 12v4m6-4v4"/></svg></span>
+        장보기 노트
+      </a>
+      <span class="private-label"><span aria-hidden="true">●</span> 이 브라우저에 저장</span>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">하나씩 적고, 가볍게 체크해요</p>
+        <h1 id="page-title">오늘의 장보기</h1>
+        <p class="intro-text">필요한 물건을 잊지 않도록.<br class="mobile-break"> 나만의 목록을 차근차근 채워 보세요.</p>
+      </section>
+
+      <section class="summary" aria-label="장보기 진행 상황">
+        <div><span class="summary-label">담아 둔 물건</span><p><strong id="total-count">0</strong><span>개</span></p></div>
+        <div><span class="summary-label">아직 살 물건</span><p><strong id="pending-count">0</strong><span>개</span></p></div>
+        <div class="progress-summary"><div class="progress-caption"><span class="summary-label">구매 완료</span><span id="progress-text">0 / 0</span></div><progress id="purchase-progress" max="1" value="0" aria-label="구매 완료 비율"></progress><span class="progress-note" id="progress-note">목록을 추가하면 시작돼요</span></div>
+      </section>
+
+      <section class="list-card" aria-labelledby="list-title">
+        <div class="card-heading"><div><p class="eyebrow">MY SHOPPING LIST</p><h2 id="list-title">장보기 목록</h2></div><span class="card-decoration" aria-hidden="true">✓</span></div>
+        <form id="add-form" novalidate>
+          <label for="item-name">살 물건</label>
+          <div class="input-row"><input id="item-name" name="item" type="text" maxlength="80" placeholder="예: 우유, 사과, 주방세제" autocomplete="off" aria-describedby="input-hint input-error" required><button class="add-button" type="submit"><span aria-hidden="true">＋</span> 추가하기</button></div>
+          <div class="input-meta"><span id="input-hint">Enter를 눌러 간편하게 추가하세요. 최대 80자</span><span id="input-error" class="input-error" role="alert"></span></div>
+        </form>
+
+        <div id="storage-warning" class="storage-warning" role="alert" hidden><p id="storage-message"></p><div class="warning-actions"><button id="retry-save" type="button" hidden>다시 저장</button><button id="backup-raw" type="button" hidden>기존 데이터 백업</button><button id="reset-storage" type="button" hidden>새 목록 시작</button></div></div>
+
+        <div class="list-toolbar"><div class="filters" role="group" aria-label="목록 보기"><button type="button" data-filter="all" aria-pressed="true">전체 <span id="all-badge">0</span></button><button type="button" data-filter="pending" aria-pressed="false">살 물건</button><button type="button" data-filter="purchased" aria-pressed="false">구매 완료</button></div><span class="list-hint">구매했다면 체크해 주세요</span></div>
+        <ul id="shopping-items" class="shopping-items" aria-label="장보기 항목"></ul>
+        <div id="empty-state" class="empty-state"><span class="empty-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M15 25h34l-4 26H19l-4-26Zm9 0 8-14 8 14M26 33v9m12-9v9"/></svg></span><h3 id="empty-title">오늘은 무엇이 필요한가요?</h3><p id="empty-description">살 물건을 하나씩 적어 보세요.<br>구매한 물건은 체크해서 정리할 수 있어요.</p></div>
+        <div class="card-footer"><span id="save-status">목록을 불러오는 중</span><span>나의 작은 장보기 습관</span></div>
+      </section>
+      <p id="announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+      <p class="local-note"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 10V7a5 5 0 0 1 10 0v3M5 10h14v11H5V10Zm7 4v3"/></svg> 목록은 외부로 전송되지 않아요. 같은 브라우저와 주소에서 다시 만나요.</p>
+    </main>
+    <footer class="page-footer">장보기는 가볍게, 하루는 조금 더 편하게.</footer>
+  </div>
+
+  <dialog id="reset-dialog" aria-labelledby="reset-title"><form method="dialog"><h2 id="reset-title">새 목록을 시작할까요?</h2><p>기존 장보기 데이터는 이 브라우저에서 삭제됩니다. 필요한 경우 먼저 백업해 주세요. 다른 앱의 데이터에는 영향을 주지 않습니다.</p><div class="dialog-actions"><button value="cancel" autofocus>취소</button><button value="reset" class="danger-button">기존 데이터 지우고 시작</button></div></form></dialog>
+</body>
+</html>
