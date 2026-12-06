@@ -65,6 +65,14 @@
 
 ---
 
+### 07. Empathy Diary
+
+일기를 브라우저에 보관하고 같은 PC의 Ollama로 감정·공감 메시지를 생성하는 개인 일기장입니다.
+
+[프로젝트 바로가기](./empathy_diary)
+
+---
+
 ## Repository Structure
 
     Personal_Projects/
@@ -74,6 +82,7 @@
     +-- shopping_list/
     +-- personal_start_page/
     +-- marketing_portfolio/
+    +-- empathy_diary/
     +-- .gitignore
     +-- README.md
 
