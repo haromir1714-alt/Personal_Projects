@@ -73,6 +73,14 @@
 
 ---
 
+### 08. Fridge Recipe
+
+로컬 AI로 사진 속 재료를 확인하고 요리를 추천받아 프로필별 레시피와 요리 기록을 보관하는 앱입니다.
+
+[프로젝트 바로가기](./fridge_recipe)
+
+---
+
 ## Repository Structure
 
     Personal_Projects/
@@ -83,6 +91,7 @@
     +-- personal_start_page/
     +-- marketing_portfolio/
     +-- empathy_diary/
+    +-- fridge_recipe/
     +-- .gitignore
     +-- README.md
 
