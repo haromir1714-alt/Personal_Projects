@@ -1,0 +1,14 @@
+{
+  "name": "personal-start-page",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "날씨·뉴스·시계·검색을 모은 한국어 시작 홈페이지",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/model.test.mjs tests/api.test.mjs tests/server.test.mjs",
+    "test:live": "node scripts/check-live.mjs",
+    "test:browser": "node tests/browser.mjs"
+  }
+}

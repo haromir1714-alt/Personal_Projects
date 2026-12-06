@@ -49,6 +49,14 @@
 
 ---
 
+### 05. Personal Start Page
+
+시계·날씨·기술 뉴스·웹 검색을 모은 한국어 시작 홈페이지입니다.
+
+[프로젝트 바로가기](./personal_start_page)
+
+---
+
 ## Repository Structure
 
     Personal_Projects/
@@ -56,6 +64,7 @@
     +-- personal_task/
     +-- quiz_/
     +-- shopping_list/
+    +-- personal_start_page/
     +-- .gitignore
     +-- README.md
 
