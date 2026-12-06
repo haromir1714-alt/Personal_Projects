@@ -81,6 +81,14 @@
 
 ---
 
+### 09. PDF Summary
+
+PDF 텍스트를 추출해 로컬 AI로 일반·간단 요약을 만들고 페이지별 원문과 인용문을 확인하는 앱입니다.
+
+[프로젝트 바로가기](./pdf_summary)
+
+---
+
 ## Repository Structure
 
     Personal_Projects/
@@ -92,6 +100,7 @@
     +-- marketing_portfolio/
     +-- empathy_diary/
     +-- fridge_recipe/
+    +-- pdf_summary/
     +-- .gitignore
     +-- README.md
 
