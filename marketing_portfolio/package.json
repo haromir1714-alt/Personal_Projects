@@ -1,0 +1,13 @@
+{
+  "name": "development-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "개발 사례·지표 비교·문의 초안을 제공하는 시험용 포트폴리오",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/model.test.mjs tests/content.test.mjs tests/server.test.mjs",
+    "test:browser": "node tests/browser.mjs"
+  }
+}

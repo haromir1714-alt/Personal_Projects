@@ -57,6 +57,14 @@
 
 ---
 
+### 06. Development Portfolio
+
+개발 사례의 지표 비교 차트, 프로젝트 검색·필터와 상세 보기, 문의 메일 초안을 제공하는 시험용 포트폴리오 템플릿입니다.
+
+[프로젝트 바로가기](./marketing_portfolio)
+
+---
+
 ## Repository Structure
 
     Personal_Projects/
@@ -65,6 +73,7 @@
     +-- quiz_/
     +-- shopping_list/
     +-- personal_start_page/
+    +-- marketing_portfolio/
     +-- .gitignore
     +-- README.md
 
